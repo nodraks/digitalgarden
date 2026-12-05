@@ -24,4 +24,4 @@ That art has its equivalent in all fields of knowledge work, I suggest. But it g
 
 > I want you to gather context about this based on what I've said (making sure to answer any questions you might have before bringing them to me) and THEN tell me what you think I am asking for and wait for me to confirm or clarify before doing anything. 
 
-This usually uncovers gaps in my explanation of the purpose of the work. More importantly, it quite often reveals that I have not properly thought through what I'm trying to achieve. The benefits of correcting both these aspects are substantial. 
+This usually uncovers gaps in my explanation of the purpose of the work. More importantly, it quite often reveals either that I have not properly thought through what I'm trying to achieve or that it is inconsistent with earlier work. The benefits of correcting these aspects are substantial. 
