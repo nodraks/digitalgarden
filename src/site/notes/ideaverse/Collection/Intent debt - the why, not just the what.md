@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/ideaverse/collection/intent-debt-the-why-not-just-the-what/","tags":["collection"],"dg-note-properties":{"description":null,"created":"2026-12-05","posted":null,"section":"diary","categories":["[[ideaverse/Collection/Anapoly Notebook]]"],"provenance":"alec","tags":["collection"]}}
+{"dg-publish":true,"permalink":"/ideaverse/collection/intent-debt-the-why-not-just-the-what/","tags":["collection"],"dg-note-properties":{"description":null,"created":"2026-12-05","posted":"2026-12-05","section":"diary","categories":["[[ideaverse/Collection/Anapoly Notebook]]"],"provenance":"alec","tags":["collection"]}}
 ---
 
 [[ideaverse/Collection/Anapoly Notebook home\|Notebook]] | [[ideaverse/Collection/Notebook diary\|Diary]] | [[ideaverse/Collection/Notebook lab notes\|Lab notes]] | [[ideaverse/Collection/Notebook resources\|Resources]] | [[ideaverse/Collection/Digital Garden\|Garden]] | [Anapoly](https://anapoly.co.uk)
