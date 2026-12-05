@@ -5,6 +5,7 @@
 [[ideaverse/Collection/Anapoly Notebook home\|Notebook]] | [[ideaverse/Collection/Notebook diary\|Diary]] | [[ideaverse/Collection/Notebook lab notes\|Lab notes]] | [[ideaverse/Collection/Notebook resources\|Resources]] | [[ideaverse/Collection/Digital Garden\|Garden]] | [Anapoly](https://anapoly.co.uk)
 
 # Intent debt: the why, not just the what
+*As AI gets better at doing things (the what), it becomes increasingly important to focus on their purpose (the why)*
 
 *Written by Alec Fearon on 5 December 2026 in Anapoly Diary*
 *Transparency label: Human-only*
