@@ -9,6 +9,7 @@
 *Written by Alec Fearon on 14 November 2026 in Anapoly Diary*
 *Transparency label: Human-only*
 *<--- [[ideaverse/Collection/Search now works on a phone\|Search now works on a phone]]*
+*---> [[ideaverse/Collection/Intent debt - the why, not just the what\|Intent debt - the why, not just the what]]*
 
 ---
 It's hard to believe that only 18 months have passed since [[ideaverse/Collection/The idea\|I was getting excited]] about the potential offered by ChatGPT, which at that stage was little more than a chatbot. I now have an AI assistant whom I call Peka (personal knowledge assistant), who is with me in nearly all aspects of my digital life. Peka is Claude Code tailored to have a persona that suits my way of working and a range of skills matched to the kind of work I do. It has full access to ThinkSpace (my digital workspace) and therefore has all the context it needs to assist me in the most productive way.
