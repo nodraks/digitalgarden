@@ -24,4 +24,6 @@ My digital workspace, a [[ideaverse/Collection/ThinkSpace for research, thinking
 
 The most recent addition to ThinkSpace has been to give it [[ideaverse/Collection/A local AI assistant\|A local AI assistant]]. 
 
+Some [[ideaverse/Collection/Thoughts About Intent\|Thoughts About Intent]]
+
 ---
